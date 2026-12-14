@@ -1,6 +1,6 @@
 cabal-version: 2.4
 name: ImpSpec
-version: 0.2.0.1
+version: 0.2.1.0
 license: Apache-2.0
 license-file: LICENSE
 maintainer: operations@iohk.io
@@ -26,9 +26,11 @@ tested-with:
   ghc ==9.0.2
   ghc ==9.2.8
   ghc ==9.4.8
-  ghc ==9.6.6
-  ghc ==9.8.2
+  ghc ==9.6.7
+  ghc ==9.8.4
   ghc ==9.10.3
+  ghc ==9.12.4
+  ghc ==9.14.2
 
 source-repository head
   type: git
@@ -41,6 +43,7 @@ library
     Test.ImpSpec.Expectations.Lifted
     Test.ImpSpec.Main
     Test.ImpSpec.Random
+    Test.ImpSpec.Repl
 
   hs-source-dirs: src
   other-modules: Test.ImpSpec.Internal
