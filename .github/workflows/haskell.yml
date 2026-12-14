@@ -157,7 +157,6 @@ jobs:
           - { cabal: "3.12", os: windows-latest, ghc: "9.10.3" }
           - { cabal: "3.12", os: windows-latest, ghc: "9.12.4" }
           - { cabal: "3.12", os: windows-latest, ghc: "9.14.2" }
-          - { cabal: "3.12", os: macOS-13, ghc: "9.0.2" }
           - { cabal: "3.12", os: macOS-latest, ghc: "9.2.8" }
           - { cabal: "3.12", os: macOS-latest, ghc: "9.4.8" }
           - { cabal: "3.12", os: macOS-latest, ghc: "9.6.7" }
